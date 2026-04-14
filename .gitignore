@@ -1,0 +1,78 @@
+# ==========================================
+# ROOT .gitignore — Personal AI Agent
+# ==========================================
+
+# ── Python ────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ───────────────────
+backend/venv/
+backend/.ai_backend/
+venv/
+env/
+.venv/
+
+# ── Environment / Secrets ─────────────────
+backend/.env
+.env
+*.env
+
+# ── Logs & Debug files ────────────────────
+*.log
+crash.log
+error.log
+error.txt
+model_test_output.txt
+server_stdout.log
+server_stderr.log
+server_out.log
+server_err.log
+server_error.log
+
+# ── Data & Vector Store ───────────────────
+backend/rag_data/
+backend/uploaded_files/
+rag_data/
+uploaded_files/
+
+# ── User Data ─────────────────────────────
+backend/users.json
+
+# ── Evaluation Artifacts ──────────────────
+backend/evaluation_results.json
+backend/eval_*.txt
+backend/eval_*.pdf
+backend/test_rag_document.txt
+
+# ── Google OAuth Credentials ──────────────
+backend/drive_credentials.json
+backend/token.json
+
+# ── Node / Frontend ───────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# ── OS Specific ───────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Misc ──────────────────────────────────
+*.csv
+*.joblib
+mcp_schema.json

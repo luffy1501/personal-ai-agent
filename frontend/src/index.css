@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* NotebookLM-inspired "Paper & Ink" Palette */
+    --background: 210 20% 98%;
+    /* #F8F9FA (Off-white background) */
+    --foreground: 220 10% 20%;
+    /* #202124 (Soft black text) */
+
+    --card: 0 0% 100%;
+    /* #FFFFFF (Pure white cards) */
+    --card-foreground: 220 10% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 10% 20%;
+
+    --primary: 217 90% 60%;
+    /* #4285F4 (Google Blue) */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 94%;
+    /* #F1F3F4 (Light gray interactive) */
+    --secondary-foreground: 220 10% 20%;
+
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 217 90% 95%;
+    /* Very light blue accent */
+    --accent-foreground: 217 90% 40%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 15% 90%;
+    /* #E0E0E0 */
+    --input: 220 15% 90%;
+    --ring: 217 90% 60%;
+
+    --radius: 1rem;
+    /* 16px (Rounded corners) */
+  }
+
+  /* Dark mode is optional/secondary for now, keeping it consistent but inverted */
+  .dark {
+    --background: 220 10% 10%;
+    --foreground: 210 20% 98%;
+    --card: 220 10% 14%;
+    --card-foreground: 210 20% 98%;
+    --popover: 220 10% 14%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 217 90% 60%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 220 15% 20%;
+    --secondary-foreground: 210 20% 98%;
+    --muted: 220 15% 20%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 30% 20%;
+    --accent-foreground: 210 20% 98%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 217 90% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+/* Custom Utilities */
+@layer utilities {
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+
+  /* Smooth transitions */
+  .transition-all-200 {
+    @apply transition-all duration-200 ease-in-out;
+  }
+}

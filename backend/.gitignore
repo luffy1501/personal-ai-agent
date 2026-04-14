@@ -1,0 +1,11 @@
+# Virtual environments
+venv/
+.ai_backend/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
